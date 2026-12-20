@@ -78,6 +78,8 @@
             pointer-events: none;
         }
 
+        main { position: relative; z-index: 10; }
+
         .neon-text-cyan {
             text-shadow: 0 0 12px rgba(0, 242, 254, 0.7), 0 0 30px rgba(0, 242, 254, 0.3);
         }
@@ -94,7 +96,7 @@
         <canvas id="three-canvas" class="w-full h-full block"></canvas>
     </div>
 
-     <!-- Navigation Header -->
+    <!-- Navigation Header -->
     <header class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-8 py-4 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto glass-panel rounded-2xl px-5 py-3 flex items-center justify-between border border-cyan-500/20 shadow-lg">
 
@@ -153,11 +155,13 @@
             </div>
         </div>
     </header>
+
+    <main>
         <!-- Hero Section -->
         <section id="hero" class="min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 pt-32 pb-16 text-center max-w-6xl mx-auto">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-cyan-400/30 bg-cyan-950/40 text-cyan-300 font-mono text-xs uppercase tracking-widest mb-6 animate-pulse-glow">
                 <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-                <span>8-HOUR INTER-COLLEGE BUILD RUSH</span>
+                <span>6-HOUR INTER-COLLEGE BUILD RUSH</span>
             </div>
 
             <h1 class="font-display font-black text-5xl sm:text-7xl lg:text-8xl tracking-tight leading-none uppercase mb-6">
@@ -177,15 +181,19 @@
                 </div>
                 <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800">
                     <i data-lucide="map-pin" class="w-4 h-4 text-pink-400"></i>
-                    <span>Campus Innovation Hub & Hybrid</span>
+                    <span>Rajasthan College of Engineering for Women, Jaipur &bull; Report by 8 AM</span>
                 </div>
                 <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800">
                     <i data-lucide="users" class="w-4 h-4 text-yellow-400"></i>
-                    <span>Teams of 4-6</span>
+                    <span>Teams of 2-4</span>
+                </div>
+                <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800">
+                    <i data-lucide="indian-rupee" class="w-4 h-4 text-emerald-400"></i>
+                    <span>Registration: ₹500</span>
                 </div>
                 <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800">
                     <i data-lucide="trophy" class="w-4 h-4 text-purple-400"></i>
-                    <span class="text-white font-bold">Up to 25,000/- Prize Pool</span>
+                    <span class="text-white font-bold">₹39,500 Prize Pool</span>
                 </div>
             </div>
 
@@ -237,7 +245,7 @@
             <!-- 4 Metrics Counter -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mb-16">
                 <div class="glass-panel p-6 rounded-2xl text-center border-t-2 border-t-cyan-400 glass-card-hover">
-                    <div class="font-display font-black text-4xl sm:text-5xl text-cyan-400 mb-1">8</div>
+                    <div class="font-display font-black text-4xl sm:text-5xl text-cyan-400 mb-1">6</div>
                     <div class="text-xs font-mono text-slate-400 uppercase">Hours of Building</div>
                 </div>
                 <div class="glass-panel p-6 rounded-2xl text-center border-t-2 border-t-purple-400 glass-card-hover">
@@ -245,8 +253,8 @@
                     <div class="text-xs font-mono text-slate-400 uppercase">Future Builders</div>
                 </div>
                 <div class="glass-panel p-6 rounded-2xl text-center border-t-2 border-t-pink-400 glass-card-hover">
-                    <div class="font-display font-black text-4xl sm:text-5xl text-pink-400 mb-1">₹25K+</div>
-                    <div class="text-xs font-mono text-slate-400 uppercase">Prizes & Bounties</div>
+                    <div class="font-display font-black text-4xl sm:text-5xl text-pink-400 mb-1">₹39.5K</div>
+                    <div class="text-xs font-mono text-slate-400 uppercase">Cash Prizes</div>
                 </div>
                 <div class="glass-panel p-6 rounded-2xl text-center border-t-2 border-t-emerald-400 glass-card-hover">
                     <div class="font-display font-black text-4xl sm:text-5xl text-emerald-400 mb-1">60+</div>
@@ -259,7 +267,8 @@
                 <div class="max-w-4xl">
                     <h2 class="font-display font-black text-3xl sm:text-5xl text-white mb-6">BUILT BY STUDENTS, FOR FUTURE SHAPERS</h2>
                     <p class="text-slate-300 leading-relaxed text-base sm:text-lg mb-8">
-TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-anniversary celebration. Over a high-energy -hour challenge, student teams transform ambitious ideas into working prototypes with the support of experienced mentors, creators, and industry leaders. It’s where raw talent meets bold ambition and real-world tech impact.                    </p>
+                        TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-anniversary celebration. Over a high-energy 6-hour challenge, student teams transform ambitious ideas into working prototypes with the support of experienced mentors, creators, and industry leaders. It’s where raw talent meets bold ambition and real-world tech impact.
+                    </p>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 font-mono text-sm text-slate-200">
                         <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/60 border border-slate-800">
                             <i data-lucide="utensils" class="w-5 h-5 text-cyan-400"></i>
@@ -278,7 +287,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
             </div>
         </section>
 
-        <!-- Complete Tracks / Domains Section (6 Comprehensive Tracks) -->
+        <!-- Tracks / Domains Section -->
         <section id="tracks" class="py-24 px-4 sm:px-6 max-w-7xl mx-auto">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="font-display font-black text-4xl sm:text-5xl text-white mb-4">TECH MISSION TRACKS</h2>
@@ -384,7 +393,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                         </div>
                         <h3 class="font-display font-bold text-2xl text-white mb-2">Open Innovation</h3>
                         <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                            Unconventional ideas that don’t fit a single box—creative solutions in education, productivity, productivity tools, gaming, and immersive digital experiences.
+                            Unconventional ideas that don’t fit a single box—creative solutions in education, productivity tools, gaming, and immersive digital experiences.
                         </p>
                     </div>
                     <div class="flex flex-wrap gap-2 text-xs font-mono text-sky-300">
@@ -396,21 +405,21 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
             </div>
         </section>
 
-        <!-- Complete Prizes & Rewards Section -->
+        <!-- Prizes & Rewards Section -->
         <section id="prizes" class="py-24 px-4 sm:px-6 max-w-7xl mx-auto">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="font-display font-black text-4xl sm:text-5xl text-white mb-4">PRIZE POOL PODIUM</h2>
-                <p class="text-slate-400 text-base">Over 25,000/- in direct cash, incubation grants, cloud compute credits, and bespoke hardware.</p>
+                <p class="text-slate-400 text-base">₹39,500 in cash prizes for the top three teams.</p>
             </div>
 
             <!-- Top 3 Podium Cards -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-end mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-end mb-8">
                 <!-- 2nd Place -->
                 <div class="glass-panel p-8 rounded-3xl text-center border-t-4 border-t-slate-400 glass-card-hover order-2 md:order-1">
                     <div class="text-4xl mb-3">🥈</div>
                     <span class="font-mono text-xs text-slate-400 uppercase tracking-widest">FIRST RUNNER UP</span>
                     <h3 class="font-display font-black text-3xl text-white mt-1 mb-2">2nd Place</h3>
-                    <div class="font-display font-black text-4xl text-slate-200 mb-4">7,500/-</div>
+                    <div class="font-display font-black text-4xl text-slate-200 mb-4">11,000/-</div>
                     <div class="inline-block px-3 py-1 bg-slate-900 border border-slate-700 text-slate-300 text-xs font-mono rounded-lg">Cash</div>
                 </div>
 
@@ -422,7 +431,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                     <div class="text-6xl mb-3 mt-2">🏆</div>
                     <span class="font-mono text-xs text-cyan-400 uppercase tracking-widest">OVERALL WINNER</span>
                     <h3 class="font-display font-black text-4xl text-white mt-1 mb-2">1st Place</h3>
-                    <div class="font-display font-black text-5xl sm:text-6xl text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-400 mb-4">11,000/-</div>
+                    <div class="font-display font-black text-5xl sm:text-6xl text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-400 mb-4">21,000/-</div>
                     <div class="inline-block px-4 py-1.5 bg-cyan-950 border border-cyan-400 text-cyan-300 text-xs font-mono rounded-lg font-bold">Cash</div>
                 </div>
 
@@ -431,11 +440,50 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                     <div class="text-4xl mb-3">🥉</div>
                     <span class="font-mono text-xs text-slate-400 uppercase tracking-widest">SECOND RUNNER UP</span>
                     <h3 class="font-display font-black text-3xl text-white mt-1 mb-2">3rd Place</h3>
-                    <div class="font-display font-black text-4xl text-amber-400 mb-4">5,000/-</div>
+                    <div class="font-display font-black text-4xl text-amber-400 mb-4">7,500/-</div>
                     <div class="inline-block px-3 py-1 bg-slate-900 border border-slate-700 text-slate-300 text-xs font-mono rounded-lg">Cash</div>
                 </div>
             </div>
-                
+        </section>
+
+        <!-- Event Timeline Section -->
+        <section id="timeline" class="py-24 px-4 sm:px-6 max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-display font-black text-4xl sm:text-5xl text-white mb-4">EVENT TIMELINE</h2>
+                <p class="text-slate-400 text-base">Registration fee: ₹500 per team</p>
+            </div>
+
+            <div class="space-y-4 font-mono text-sm">
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 border-l-4 border-l-pink-400">
+                    <span class="text-pink-400 font-bold w-48 shrink-0">31 DEC 2026</span>
+                    <span class="text-slate-200">Registration closes</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 border-l-4 border-l-cyan-400">
+                    <span class="text-cyan-400 font-bold w-48 shrink-0">10 JAN 2027</span>
+                    <span class="text-slate-200">Screening day</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 border-l-4 border-l-emerald-400">
+                    <span class="text-emerald-400 font-bold w-48 shrink-0">28 JAN 2027</span>
+                    <span class="text-slate-200">Hackathon day &bull; Venue: Rajasthan College of Engineering for Women, Jaipur</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                    <span class="text-cyan-300 w-48 shrink-0">Till 8:00 AM</span>
+                    <span class="text-slate-200">Reporting (strictly till 8 AM only)</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                    <span class="text-cyan-300 w-48 shrink-0">9:00 AM – 3:00 PM</span>
+                    <span class="text-slate-200">Hackathon round</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                    <span class="text-cyan-300 w-48 shrink-0">3:00 PM – 4:00 PM</span>
+                    <span class="text-slate-200">Evaluation &amp; judgement round</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                    <span class="text-cyan-300 w-48 shrink-0">4:00 PM – 5:00 PM</span>
+                    <span class="text-slate-200">Winning ceremony</span>
+                </div>
+            </div>
+        </section>
 
         <!-- Sponsors & Partners Section -->
         <section id="sponsors" class="py-24 px-4 sm:px-6 max-w-7xl mx-auto">
@@ -444,24 +492,23 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                 <p class="text-slate-400 text-base">Powered by the people, platforms, and builders shaping the next generation of tech.</p>
             </div>
 
-           <!-- Tier 1: Alpha Partners -->
-<div class="mb-10 text-center">
-    <span class="text-[11px] font-mono uppercase tracking-widest text-slate-500 block mb-4">
-        &mdash; ALPHA TIER &mdash;
-    </span>
+            <!-- Tier 1: Alpha Partners -->
+            <div class="mb-10 text-center">
+                <span class="text-[11px] font-mono uppercase tracking-widest text-slate-500 block mb-4">
+                    &mdash; ALPHA TIER &mdash;
+                </span>
 
-    <div class="flex justify-center items-center w-full">
-        <div class="glass-panel p-8 rounded-2xl flex items-center justify-center border border-cyan-500/30 glass-card-hover w-full max-w-xs">
-            <span class="font-display font-black text-2xl text-slate-200 tracking-wider">
-                Code<span class="text-cyan-400">Tantra</span>
-            </span>
-        </div>
-    </div>
-</div>
-</div>
-</section>
+                <div class="flex justify-center items-center w-full">
+                    <div class="glass-panel p-8 rounded-2xl flex items-center justify-center border border-cyan-500/30 glass-card-hover w-full max-w-xs">
+                        <span class="font-display font-black text-2xl text-slate-200 tracking-wider">
+                            Code<span class="text-cyan-400">Tantra</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <!-- Complete FAQs Accordion Section -->
+        <!-- FAQs Accordion Section -->
         <section id="faqs" class="py-24 px-4 sm:px-6 max-w-4xl mx-auto">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="font-display font-black text-4xl text-white mb-4">FREQUENTLY ASKED QUESTIONS</h2>
@@ -475,7 +522,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                         <i data-lucide="chevron-down" id="faq-icon-1" class="w-5 h-5 text-cyan-400 transition-transform duration-300"></i>
                     </button>
                     <div id="faq-answer-1" class="hidden px-6 pb-6 text-slate-300 text-sm leading-relaxed border-t border-slate-800/60 pt-4">
-                        All currently enrolled undergraduate, postgraduate, and diploma students from any recognized university or college across the world are eligible. We welcome both experienced builders and first-time participants with big ideas.
+                        All currently enrolled undergraduate, postgraduate, and diploma students from any recognized university or college are eligible. We welcome both experienced builders and first-time participants with big ideas.
                     </div>
                 </div>
 
@@ -485,7 +532,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                         <i data-lucide="chevron-down" id="faq-icon-2" class="w-5 h-5 text-cyan-400 transition-transform duration-300"></i>
                     </button>
                     <div id="faq-answer-2" class="hidden px-6 pb-6 text-slate-300 text-sm leading-relaxed border-t border-slate-800/60 pt-4">
-                        No! TECHVYOM is completely free to join. Meals, energy drinks, Wi-Fi, mentorship, and essential hacker kits are provided at no cost to accepted teams.
+                        Yes, the registration fee is ₹500 per team. Registrations close on 31 December 2026. Meals, Wi-Fi, mentorship, and hacker kits are provided to registered teams.
                     </div>
                 </div>
 
@@ -495,7 +542,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                         <i data-lucide="chevron-down" id="faq-icon-3" class="w-5 h-5 text-cyan-400 transition-transform duration-300"></i>
                     </button>
                     <div id="faq-answer-3" class="hidden px-6 pb-6 text-slate-300 text-sm leading-relaxed border-t border-slate-800/60 pt-4">
-                        Teams must consist of 2 to 4 members. If you don't have a team yet, you can register solo and join our official team-matching mixer on Day 1 before the hack starts.
+                        Teams must consist of 2 to 4 members. If you don't have a team yet, you can register solo and join our official team-matching mixer before the hack starts.
                     </div>
                 </div>
 
@@ -515,7 +562,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                         <i data-lucide="chevron-down" id="faq-icon-5" class="w-5 h-5 text-cyan-400 transition-transform duration-300"></i>
                     </button>
                     <div id="faq-answer-5" class="hidden px-6 pb-6 text-slate-300 text-sm leading-relaxed border-t border-slate-800/60 pt-4">
-                        Bring your student ID, laptop, chargers, extension cords, hardware development kits (if participating in the IoT track), and personal toiletries if staying on campus overnight.
+                        The event is at Rajasthan College of Engineering for Women, Jaipur. Bring your student ID, laptop, chargers, extension cords, and hardware development kits (if building a hardware project). Reporting closes strictly at 8:00 AM, so please arrive on time.
                     </div>
                 </div>
             </div>
@@ -552,7 +599,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                 </div>
                 <div>
                     <h3 class="font-display font-bold text-2xl text-white">TECHVYOM Registration</h3>
-                    <p class="text-xs font-mono text-cyan-400">Open for builders ready to ship</p>
+                    <p class="text-xs font-mono text-cyan-400">Registration fee: ₹500 &bull; Closes 31 Dec</p>
                 </div>
             </div>
 
@@ -573,11 +620,11 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                     <div>
                         <label class="block text-xs font-mono text-slate-300 mb-1">Track</label>
                         <select id="reg-track" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:border-cyan-400 outline-none">
-                            <option>Generative AI & LLMs</option>
-                            <option>Web3 & DeFi</option>
-                            <option>HealthTech & Bio</option>
-                            <option>CyberSecurity</option>
-                            <option>ClimateTech & IoT</option>
+                            <option>Smart Cities</option>
+                            <option>AgriTech</option>
+                            <option>Healthcare</option>
+                            <option>ClimateTech & Sustainability</option>
+                            <option>Industrial Automation & Safety</option>
                             <option>Open Innovation</option>
                         </select>
                     </div>
@@ -588,7 +635,7 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
                 </div>
 
                 <button id="reg-submit-btn" type="submit" class="w-full mt-4 py-3.5 rounded-xl font-display font-bold text-sm text-black bg-gradient-to-r from-cyan-400 via-sky-300 to-emerald-400 hover:opacity-95 transition-all flex items-center justify-center gap-2">
-                    <i data-lucide="check" class="w-4 h-4"></i> SUBMIT TO EXPRESS BACKEND
+                    <i data-lucide="check" class="w-4 h-4"></i> SUBMIT REGISTRATION
                 </button>
             </form>
         </div>
@@ -776,9 +823,9 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
             lucide.createIcons();
         };
 
-        // Countdown Timer Logic (Target: 29 January 2027)
+        // Countdown Timer Logic (Target: 28 January 2027, 9:00 AM IST)
         function startCountdown() {
-            const target = new Date('2027-01-29T00:00:00');
+            const target = new Date('2027-01-28T09:00:00+05:30');
             setInterval(() => {
                 const distance = target.getTime() - new Date().getTime();
                 if (distance > 0) {
@@ -820,17 +867,17 @@ TECHVYOM is the flagship innovation sprint of RAJOTSAV, our college’s 25th-ann
 
                 if (response.ok) {
                     closeRegisterModal();
-                    showToast(`🚀 Registered! Pass ID: ${result.data.registrationId}`);
+                    showToast(`🚀 Registered! Pass ID: ${result.data.registrationId} (Fee: ₹500)`);
                     document.getElementById('reg-form').reset();
                 } else {
                     showToast(`⚠️ ${result.message || 'Submission failed'}`);
                 }
             } catch (err) {
                 closeRegisterModal();
-                showToast(`🚀 Welcome aboard, ${payload.fullName}! (Saved locally)`);
+                showToast(`⚠️ Could not reach the server. Please try again.`);
             } finally {
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = `<i data-lucide="check" class="w-4 h-4"></i> SUBMIT TO EXPRESS BACKEND`;
+                submitBtn.innerHTML = `<i data-lucide="check" class="w-4 h-4"></i> SUBMIT REGISTRATION`;
                 lucide.createIcons();
             }
         }
